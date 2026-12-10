@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Collection of Cat Pictures</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="welcomeUser()">
+
+    <!-- Original Template Credit -->
+    <div style="background:#222; color:white; text-align:center; padding:12px;">
+        Original Template:
+        <a href="https://freewebsitetemplates.com/preview/ecologicalwebsitetemplate/index.html"
+           target="_blank"
+           style="color:lightblue;">
+           Ecothunder Website Template
+        </a>
+    </div>
+
+    <!-- Welcome Message -->
+    <div id="welcomeMessage" style="text-align:center; padding:20px;"></div>
+
+    <!-- Header -->
+    <div id="header">
+        <h1 style="text-align:center; font-family:Georgia, serif;">
+            MY COLLECTION OF CAT PICTURES🐾
+        </h1>
+    </div>
+
+    <!-- Main Content -->
+    <div id="content">
+
+        <!-- Favourite Cat Selection -->
+        <h2>Which cat is your favourite?</h2>
+
+        <select id="catNumber" style="padding:10px;">
+            <option value="1">Cat 1</option>
+            <option value="2">Cat 2</option>
+            <option value="3">Cat 3</option>
+            <option value="4">Cat 4</option>
+            <option value="5">Cat 5</option>
+            <option value="6">Cat 6</option>
+        </select>
+
+        <button onclick="chooseCat()" style="background:black; color:white; padding:10px;">
+            Submit
+        </button>
+
+        <p id="result" style="text-align:center; font-weight:bold;"></p>
+
+        <!-- Images -->
+        <div style="text-align:center;">
+
+            <div style="display:inline-block;">
+                <img src="images/img1.jpg" style="width:400px; height:auto;" alt="Cat Picture 1">
+                <h3>Cat 1</h3>
+            </div>
+
+            <div style="display:inline-block;">
+                <img src="images/img2.jpg" style="width:400px; height:auto;" alt="Cat Picture 2">
+                <h3>Cat 2</h3>
+            </div>
+
+            <div style="display:inline-block;">
+                <img src="images/img3.jpg" style="width:400px; height:auto;" alt="Cat Picture 3">
+                <h3>Cat 3</h3>
+            </div>
+
+            <div style="display:inline-block;">
+                <img src="images/img4.jpg" style="width:400px; height:auto;" alt="Cat Picture 4">
+                <h3>Cat 4</h3>
+            </div>
+
+            <div style="display:inline-block;">
+                <img src="images/img7.jpg" style="width:400px; height:auto;" alt="Cat Picture 5">
+                <h3>Cat 5</h3>
+            </div>
+
+            <div style="display:inline-block;">
+                <img src="images/img6.jpg" style="width:400px; height:auto;" alt="Cat Picture 6">
+                <h3>Cat 6</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div id="footer">
+
+        <p>
+            Created by: DAS PAROMITA <br>
+            Student ID: 26314005
+        </p>
+
+    </div>
+
+    <script>
+
+        // Welcome pop-up
+        function welcomeUser(){
+
+            alert("Welcome to my website!");
+
+            personalizeMessage();
+
+        }
+
+        // Personalized welcome message
+        function personalizeMessage(){
+
+            let name = prompt("Enter your name:");
+
+            if(name === "" || name === null){
+                name = "Guest";
+            }
+
+            document.getElementById("welcomeMessage").textContent =
+            "Welcome, " + name + "! Enjoy my collection of cat pictures.";
+
+        }
+
+        // Favourite cat selection
+        function chooseCat(){
+
+            let number = document.getElementById("catNumber").value;
+
+            document.getElementById("result").textContent =
+            "You chose Cat " + number + "! Great choice!";
+
+        }
+
+    </script>
+
+</body>
+</html>
